@@ -1,38 +1,69 @@
-# Frontend Mentor · Next.js
+<p align="center">
+  <a href="README.md">Español</a> · <a href="README.en.md">English</a>
+</p>
 
-[Versión en español](./README.md)
+<h1 align="center">Frontend Mentor Next.js</h1>
 
-The same [Frontend Mentor](https://www.frontendmentor.io) challenges, collected in one Next.js app. Each challenge stays isolated so its files do not mix. The HTML set is [Frontend-Mentor](https://github.com/FraVelz/Frontend-Mentor).
+<p align="center">
+  <img src="public/ecommerce-product-page/screenshot.png" alt="Screenshot of the challenge product page" width="800">
+</p>
 
-| | |
-| --- | --- |
-| Autor | [Fravelz](https://github.com/FraVelz) |
-| Licencia | This repository does not include a license file. |
-| Sitio | https://frontend-mentor-nextjs-one.vercel.app |
+<p align="center">The same challenges, now in Next.js. Ordered practice.</p>
 
-## Stack
+A collection with CI and tests, published at [frontend-mentor-nextjs-one.vercel.app](https://frontend-mentor-nextjs-one.vercel.app). It has no license. The HTML collection covers the portfolio slot better.
 
-- Next.js, React, TypeScript, Tailwind CSS
-- pnpm
+<p align="center">
+  <a href="https://github.com/FraVelz/Frontend-Mentor-Nextjs/actions/workflows/ci.yml"><img src="https://github.com/FraVelz/Frontend-Mentor-Nextjs/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+</p>
 
-## Base layout
+<p align="center">
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,pnpm,githubactions&theme=dark&perline=6">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,pnpm,githubactions&theme=light&perline=6">
+      <img alt="Next.js, React, TypeScript, Tailwind, pnpm, GitHub Actions" src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,pnpm,githubactions&perline=6">
+    </picture>
+  </a>
+</p>
 
-Repository skeleton. Inner files change; these pieces stay.
+## ✨ Features
 
-```text
-src/
-  app/          routes and index
-  components/   shared UI
-  data/         challenge registry
-  features/     one folder per challenge
-  lib/          support
-public/         global static files
-docs/           notes
-```
+- One challenge per route, in Next.js.
+- CI in `ci.yml` and `pnpm test`.
+- Practice. The public showcase is still Frontend-Mentor.
 
-## Run
+> [!NOTE]
+> There is no license file. The vanilla collection, with MIT, is the one you can show.
+
+## 🛠️ Tech stack
+
+- **Next.js and React** — the challenges.
+- **pnpm** — workspace, lint, and test.
+
+## 🚀 Quick start
 
 ```bash
 pnpm install
 pnpm dev
 ```
+
+> [!IMPORTANT]
+> `pnpm test` is the suite. CI runs `ci.yml`.
+
+## 📖 Usage
+
+`pnpm dev` opens the app. Each challenge is a route, not a separate package.
+
+> [!TIP]
+> For the portfolio, link Frontend-Mentor. This repo is the practice in order.
+
+## 🤝 Contributing
+
+> [!CAUTION]
+> Do not present it as the challenge product. It is the second collection and it has no license.
+
+Repository by [FraVelz](https://github.com/FraVelz).
+
+## 📄 License
+
+This repository does not include a license file.
