@@ -26,7 +26,7 @@ Colección con CI y pruebas, publicada en [frontend-mentor-nextjs-one.vercel.app
   </a>
 </p>
 
-## ✨ Características
+## Características
 
 - Un reto por ruta, en Next.js.
 - CI en `ci.yml` y `pnpm test`.
@@ -35,12 +35,12 @@ Colección con CI y pruebas, publicada en [frontend-mentor-nextjs-one.vercel.app
 > [!NOTE]
 > No hay archivo de licencia. La colección vanilla, con MIT, es la que se puede enseñar.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 - **Next.js y React** — los retos.
 - **pnpm** — workspace, lint y test.
 
-## 🚀 Inicio rápido
+## Inicio rápido
 
 ```bash
 pnpm install
@@ -50,20 +50,20 @@ pnpm dev
 > [!IMPORTANT]
 > `pnpm test` es la suite. CI corre `ci.yml`.
 
-## 📖 Uso
+## Uso
 
 `pnpm dev` abre la app. Cada reto está en su ruta, no en un paquete aparte.
 
 > [!TIP]
 > Para el portafolio, enlaza Frontend-Mentor. Este repo es el orden de la práctica.
 
-## 🤝 Contribuir
+## Contribuir
 
 > [!CAUTION]
 > No lo presentes como el producto de retos. Es la segunda colección y no tiene licencia.
 
 Repositorio de [FraVelz](https://github.com/FraVelz).
 
-## 📄 Licencia
+## Licencia
 
 Este repositorio no incluye un archivo de licencia.
