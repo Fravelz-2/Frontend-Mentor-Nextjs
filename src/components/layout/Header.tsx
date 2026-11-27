@@ -40,16 +40,16 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="border-b border-white/10 bg-zinc-950/80 backdrop-blur-md">
+    <header className="border-b border-sky-500/20 bg-zinc-950">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           className={cn(
-            "rounded-sm text-lg font-semibold tracking-tight text-zinc-100 transition hover:text-sky-400",
+            "rounded-sm text-lg font-semibold tracking-tight text-zinc-50 transition hover:text-sky-300",
             "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400",
           )}
         >
-          Frontend Mentor <span className="font-normal text-zinc-500">· Next.js</span>
+          Frontend Mentor <span className="font-normal text-sky-400/80">· Next.js</span>
         </Link>
         <nav aria-label="Principal" className="flex flex-wrap items-center gap-6">
           {navItems.map(({ href, label, isActive }) => (

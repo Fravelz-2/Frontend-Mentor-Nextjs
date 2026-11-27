@@ -7,7 +7,9 @@ export function HeroTechStack() {
       className={cn(
         "group/hero-stack relative mx-auto w-fit lg:mx-0 lg:max-w-none",
         "w-full rounded-3xl p-4",
-        "bg-linear-to-tr from-transparent from-20% to-[rgba(0,0,0,0.5)] to-100%",
+        // Mismo estilo diagonal; más opaco + borde suave para que se lea sobre zinc-950.
+        "bg-linear-to-tr from-zinc-900/40 from-15% via-zinc-950/80 to-black to-100%",
+        "ring-1 ring-inset ring-white/10",
       )}
       aria-label="Stack tecnológico del proyecto"
     >

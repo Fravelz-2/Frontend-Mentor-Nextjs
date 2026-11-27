@@ -26,8 +26,8 @@ export default function Layout({
   return (
     <div
       className={cn(
-        "flex min-h-screen flex-col font-sans selection:bg-sky-400 selection:text-zinc-950",
-        "text-foreground bg-radial bg-fixed text-[16px]",
+        "flex min-h-screen flex-col bg-zinc-950 font-sans text-[16px] text-zinc-100",
+        "selection:bg-sky-400 selection:text-zinc-950",
       )}
     >
       <SkipToMain />

@@ -32,7 +32,15 @@ const statusLabels: Record<Challenge["status"], string> = {
 const goldBadgeClass = "bg-amber-400/15 text-amber-100 ring-amber-300/35";
 
 const linkButtonClass =
-  "inline-flex w-full items-center justify-center rounded-lg border border-sky-400/35 bg-sky-500/10 px-3 py-2.5 text-center text-sm font-semibold text-sky-100 shadow-sm transition hover:border-sky-400/50 hover:bg-sky-500/20 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400";
+  "inline-flex w-full cursor-pointer items-center justify-center rounded-lg border border-sky-400/35 bg-sky-500/10 px-3 py-2.5 text-center text-sm font-semibold text-sky-100 shadow-sm transition hover:border-sky-400/50 hover:bg-sky-500/20 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400";
+
+const openChallengeClass = cn(
+  "flex size-10 shrink-0 cursor-pointer items-center justify-center self-start rounded-lg",
+  "bg-sky-500/15 text-sky-400 ring-1 ring-sky-400/20 transition duration-200",
+  "hover:bg-sky-500/40 hover:text-sky-100 hover:ring-sky-300/50",
+  "motion-safe:hover:translate-x-0.5 motion-reduce:hover:translate-x-0",
+  "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400",
+);
 
 // * Components ********************************************************************************* //
 function PreviewHeader({ challenge }: { challenge: Challenge }) {
@@ -156,12 +164,10 @@ export function CardBody({ challenge }: { challenge: Challenge }) {
             </ul>
           </div>
           {challenge.implementationHref ? (
-            <span
-              className={cn(
-                "flex size-10 shrink-0 items-center justify-center self-start rounded-lg bg-sky-500/15 text-sky-400 transition",
-                "motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:bg-sky-500/25 motion-reduce:group-hover:translate-x-0",
-              )}
-              aria-hidden
+            <Link
+              href={challenge.implementationHref}
+              className={openChallengeClass}
+              aria-label={`Abrir reto ${challenge.title}`}
             >
               <svg
                 className="size-4"
@@ -171,17 +177,24 @@ export function CardBody({ challenge }: { challenge: Challenge }) {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
+                aria-hidden
               >
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
-            </span>
+            </Link>
           ) : null}
         </div>
 
         <div className={cn("flex flex-col gap-2 border-t border-white/10 pt-3 text-left")}>
           <p className="text-[0.65rem] font-semibold tracking-wide text-zinc-500 uppercase">Enlaces</p>
           <ul className="flex list-none flex-col gap-2 [&>li]:m-0 [&>li]:p-0">
-            {fmHref ? (
+            {challenge.implementationHref ? (
+              <li>
+                <Link href={challenge.implementationHref} className={linkButtonClass}>
+                  Solución en FM
+                </Link>
+              </li>
+            ) : fmHref ? (
               <li>
                 <a href={fmHref} target="_blank" rel="noopener noreferrer" className={linkButtonClass} title={fmTitle}>
                   Solución en FM

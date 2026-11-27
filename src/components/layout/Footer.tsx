@@ -6,7 +6,7 @@ const footerNavLinkClass =
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-auto border-t border-white/10 bg-zinc-950/80 backdrop-blur-sm">
+    <footer className="mt-auto border-t border-sky-500/20 bg-zinc-950">
       <div
         className={cn(
           "mx-auto flex max-w-7xl flex-col gap-6 px-4 py-10 sm:px-6 sm:py-12 lg:px-8",
@@ -14,7 +14,7 @@ export function Footer() {
         )}
       >
         <div className="max-w-md">
-          <p className="text-sm font-semibold text-zinc-200">(FV) Fravelz</p>
+          <p className="text-sm font-semibold text-zinc-50">(FV) Fravelz</p>
           <p className="mt-2 text-sm leading-relaxed text-zinc-400">
             Versión Next.js de la colección de retos. Pensada para practicar App Router, componentes react y despliegues
             más cercanos a un entorno profesional.
@@ -22,7 +22,7 @@ export function Footer() {
         </div>
 
         <nav aria-label="Enlaces">
-          <p className="text-[0.7rem] font-semibold tracking-[0.14em] text-zinc-500 uppercase">Enlaces</p>
+          <p className="text-[0.7rem] font-semibold tracking-[0.14em] text-sky-400/70 uppercase">Enlaces</p>
           <ul className="mt-3 flex list-none flex-col gap-2 text-sm [&>li]:m-0 [&>li]:p-0">
             <li>
               <a
@@ -58,11 +58,11 @@ export function Footer() {
         </nav>
       </div>
 
-      <div className="border-t border-white/5 py-4 text-center">
+      <div className="border-t border-sky-500/10 py-4 text-center">
         <p className="text-xs text-zinc-500">
           © {year} Fravelz ·{" "}
           <a
-            className="text-sky-500/90 underline decoration-sky-500/30 underline-offset-2 hover:text-sky-400"
+            className="text-sky-400 underline decoration-sky-400/30 underline-offset-2 hover:text-sky-300"
             href="https://www.frontendmentor.io/"
             rel="noopener noreferrer"
             target="_blank"

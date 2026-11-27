@@ -28,7 +28,7 @@ const difficultyFilters: { id: DifficultyFilter; label: string }[] = [
 
 function filterToggleClass(active: boolean) {
   return cn(
-    "rounded-md px-2.5 py-1.5 text-xs font-medium ring-1 ring-inset transition",
+    "cursor-pointer rounded-md px-2.5 py-1.5 text-xs font-medium ring-1 ring-inset transition",
     "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400",
     active
       ? "bg-sky-500/20 text-sky-100 ring-sky-400/40"
@@ -104,9 +104,9 @@ export function ChallengeGrid({ challenges }: { challenges: Challenge[] }) {
             <li key={c.slug}>
               <article
                 className={cn(
-                  "group flex flex-1 flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.06]",
-                  "shadow-[0_4px_24px_rgba(0,0,0,0.35)] backdrop-blur-md transition duration-200",
-                  "hover:border-sky-400/35 hover:bg-white/[0.09]",
+                  "group flex flex-1 flex-col overflow-hidden rounded-2xl border border-white/10 bg-zinc-900",
+                  "shadow-[0_4px_24px_rgba(0,0,0,0.35)] transition duration-200",
+                  "hover:border-sky-400/35 hover:bg-zinc-900",
                   "hover:shadow-[0_0_0_1px_rgba(56,189,248,0.12),0_16px_48px_rgba(0,0,0,0.35)]",
                   "focus-within:outline focus-within:outline-2 focus-within:outline-offset-2",
                   "focus-within:outline-sky-400",
