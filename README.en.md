@@ -5,7 +5,7 @@
 <h1 align="center">Frontend Mentor Next.js</h1>
 
 <p align="center">
-  <img src="public/ecommerce-product-page/screenshot.png" alt="Screenshot of the challenge product page" width="800">
+  <img src="public/hub/next-index.png" alt="Screenshot of the Frontend Mentor Next.js practice hub" width="800">
 </p>
 
 <p align="center">The same challenges, now in Next.js. Ordered practice.</p>
