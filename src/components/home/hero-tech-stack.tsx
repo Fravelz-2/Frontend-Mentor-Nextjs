@@ -9,7 +9,7 @@ export function HeroTechStack() {
         "w-full rounded-3xl p-4",
         // Mismo estilo diagonal; más opaco + borde suave para que se lea sobre zinc-950.
         "bg-linear-to-tr from-zinc-900/40 from-15% via-zinc-950/80 to-black to-100%",
-        "ring-1 ring-inset ring-white/10",
+        "ring-1 ring-white/10 ring-inset",
       )}
       aria-label="Stack tecnológico del proyecto"
     >
